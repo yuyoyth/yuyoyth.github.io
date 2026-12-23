@@ -3,7 +3,7 @@
 
 Independent Researcher · Mathematics, Physics & Systems Engineering
 
-[Academic Homepage](https://yuyoyth.github.io/) · [ORCID 0009-0005-1361-599X](https://orcid.org/0009-0005-1361-599X) · [X (@yaotinghao)](https://x.com/yaotinghao) · [中文版 ↓](#zh)
+[Academic Homepage](https://yuyoyth.github.io/) · [ORCID 0009-0005-1361-599X](https://orcid.org/0009-0005-1361-599X) · [X (@yaotinghao)](https://x.com/yaotinghao) · [me@tinghaoyao.org](mailto:me@tinghaoyao.org) · [yuyoyth@gmail.com](mailto:yuyoyth@gmail.com) · [中文版 ↓](#zh)
 
 #### Releases (Reverse Chronological)
 
@@ -26,7 +26,7 @@ Independent Researcher · Mathematics, Physics & Systems Engineering
 
 独立研究者 · 基础数学、理论物理与系统工程
 
-[个人学术主页](https://yuyoyth.github.io/) · [ORCID 0009-0005-1361-599X](https://orcid.org/0009-0005-1361-599X) · [X (@yaotinghao)](https://x.com/yaotinghao) · [English ↑](#top)
+[个人学术主页](https://yuyoyth.github.io/) · [ORCID 0009-0005-1361-599X](https://orcid.org/0009-0005-1361-599X) · [X (@yaotinghao)](https://x.com/yaotinghao) · [me@tinghaoyao.org](mailto:me@tinghaoyao.org) · [yuyoyth@gmail.com](mailto:yuyoyth@gmail.com) · [English ↑](#top)
 
 #### 公开成果与工程发布轨迹（时间倒序）
 
